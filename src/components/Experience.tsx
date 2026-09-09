@@ -4,10 +4,22 @@ import React from 'react';
 const Experience = () => {
   const experiences = [
     {
+      title: "Program Manager",
+      company: "Tesla",
+      location: "Palo Alto",
+      period: "September 2026 - Present ",
+      website: "https://www.tesla.com",
+      description: "",
+      responsibilities: [
+        "Working on Robotaxi service and operations team"
+      ]
+
+    },
+    {
       title: "Product Management",
       company: "Simplii Financial - CIBC",
       location: "Toronto, ON",
-      period: "January 2026 - Current",
+      period: "January 2026 - August 2026 ",
       website: "https://www.simplii.com",
       description: "",
       responsibilities: [
