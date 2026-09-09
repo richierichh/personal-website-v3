@@ -13,13 +13,13 @@ const About = () => {
             
             <div className="space-y-8 text-lg md:text-xl leading-relaxed text-muted-foreground">
               <p>
-              Hi! I&apos;m Richard, a current student pursing Masters of Computer Science at Georgia Tech with a passion for building impactful products that improve people&apos;s lives. I’m actively seeking for 2027 new grad opportunities in product management or software engineering.
+              Hi! I&apos;m Richard, a current student pursuing a Master&apos;s in Computer Science at Georgia Tech with a passion for building impactful products that improve people&apos;s lives. I&apos;m actively seeking 2027 new grad opportunities in product management or software engineering.
               </p>
               <p> 
-              I am currently working at Tesla as a Program Manager working on service and operations for Robotaxi. Previosuly I worked as a Product Manager at Simplii Financial, where I am worked on the payments and card management team for the online banking platform. Previously I worked as a Software Engineer at Dayforce, where I contributed to migrating a legacy test automation framework to a modern framework called SpecFlow. 
+              I am currently working at Tesla as a Program Manager on service and operations for Robotaxi. Previously, I worked as a Product Manager at Simplii Financial, where I worked on the payments and card management team for the online banking platform. Before that, I worked as a Software Engineer at Dayforce, where I contributed to migrating a legacy test automation framework to a modern framework called SpecFlow.
               </p>
               <p>
-                I am a dedicated and adaptable individual with a passion for building products that are both meaningful and user-friendly. I am always looking for new challenges and opportunities to grow. Lets connect! 
+                I am a dedicated and adaptable individual with a passion for building products that are both meaningful and user-friendly. I am always looking for new challenges and opportunities to grow. Let&apos;s connect!
               </p>
             </div>
             

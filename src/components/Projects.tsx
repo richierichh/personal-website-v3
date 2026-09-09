@@ -5,7 +5,7 @@ import { useState } from 'react';
 const projects = [
   {
     title: 'Product Case Study: Workday',
-    description: "A case study on how to improve Workday's job application platform and process giving users a better experience",
+    description: "A case study on how to improve Workday's job application platform and process to give users a better experience",
     link: '/project-workday',
     tags: ['UX Design', 'Product Research', 'User Research'],
     image: '/workday logo.png',
@@ -28,7 +28,7 @@ const projects = [
   },
   {
     title: 'AlanAI Ecommerce Web App',
-    description: 'Simple Ecommerce app integrated with AlanAI that allows user to add, remove and checkout items using their voice',
+    description: 'Simple e-commerce app integrated with AlanAI that allows users to add, remove, and check out items using their voice',
     link: '',
     github: 'https://github.com/richierichh/AlanAI-Ecommerce-App',
     tags: ['React', 'AlanAI API'],

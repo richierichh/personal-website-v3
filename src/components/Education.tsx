@@ -14,11 +14,11 @@ const Education = () => {
               <div className="space-y-6">
                 <div>
                 <div className="text-lg font-medium">Georgia Institute of Technology</div>
-                  <div className="text-muted-foreground"> Masters of Science in Computer Science - Specialization in Artificial Intelligence and Human Computer Interaction</div>
-                  <div className="text-sm text-muted-foreground mt-1">Expected Grad: August 2027</div>
-                  <div className="text-lg font-medium">Wilfrid Laurier University </div>
-                  <div className="text-muted-foreground">Honours Bachelor of Science in Computer Science - Specialization in Big Data</div>
-                  <div className="text-sm text-muted-foreground mt-1"> Graduated June 2025</div>
+                  <div className="text-muted-foreground">Master of Science in Computer Science — Specialization in Artificial Intelligence and Human-Computer Interaction</div>
+                  <div className="text-sm text-muted-foreground mt-1">Expected graduation: August 2027</div>
+                  <div className="text-lg font-medium">Wilfrid Laurier University</div>
+                  <div className="text-muted-foreground">Honours Bachelor of Science in Computer Science — Specialization in Big Data</div>
+                  <div className="text-sm text-muted-foreground mt-1">Graduated June 2025</div>
                 </div>
                 
               </div>

@@ -11,12 +11,12 @@ const Experience = () => {
       website: "https://www.tesla.com",
       description: "",
       responsibilities: [
-        "Working on Robotaxi service and operations team"
+        "Working on the Robotaxi service and operations team"
       ]
 
     },
     {
-      title: "Product Management",
+      title: "Product Manager",
       company: "Simplii Financial - CIBC",
       location: "Toronto, ON",
       period: "January 2026 - August 2026 ",
@@ -49,7 +49,7 @@ const Experience = () => {
       ]
     },
     {
-      title: "Business Systems Analyst Intern",
+      title: "Software Engineer Intern",
       company: "CIBC Capital Markets",
       location: "Toronto, ON",  
       period: "September 2023 - December 2023",
