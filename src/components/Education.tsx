@@ -1,59 +1,29 @@
-import { Download } from 'lucide-react';
-
 const Education = () => {
   return (
-    <section id="Education" className="py-32 section-padding bg-gray-50 dark:bg-[#141414] dark:text-white">
+    <section id="education" className="py-32 section-padding section-surface dark:text-white section-divider">
       <div className="max-content-width">
         <div className="animate-fade-in">
           <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-20 leading-tight">
             Education
           </h2>
-          
-          <div className="grid md:grid-cols-2 gap-16 mb-20">
-            <div>
-              <div className="space-y-6">
-                <div>
-                <div className="text-lg font-medium">Georgia Institute of Technology</div>
-                  <div className="text-muted-foreground">Master of Science in Computer Science — Specialization in Artificial Intelligence and Human-Computer Interaction</div>
-                  <div className="text-sm text-muted-foreground mt-1">Expected graduation: August 2027</div>
-                  <div className="text-lg font-medium">Wilfrid Laurier University</div>
-                  <div className="text-muted-foreground">Honours Bachelor of Science in Computer Science — Specialization in Big Data</div>
-                  <div className="text-sm text-muted-foreground mt-1">Graduated June 2025</div>
-                </div>
-                
+
+          <div className="grid md:grid-cols-2 gap-12 md:gap-16">
+            <div className="space-y-3 pb-2 border-b border-transparent md:border-none">
+              <div className="text-lg font-medium">Georgia Institute of Technology</div>
+              <div className="text-muted-foreground leading-relaxed">
+                Master of Science in Computer Science — Specialization in Artificial Intelligence and Human-Computer Interaction
               </div>
+              <div className="text-sm text-muted-foreground">Expected graduation: December 2027 · GPA: 4.0</div>
             </div>
-            
-            {/*
-            <div>
-              <h3 className="text-xl font-medium mb-8 text-muted-foreground">Certifications</h3>
-              <div className="space-y-6">
-                <div>
-                  <div className="text-lg font-medium">AWS Certified Developer</div>
-                  <div className="text-muted-foreground">Amazon Web Services</div>
-                  <div className="text-sm text-muted-foreground mt-1">2022</div>
-                </div>
-                <div>
-                  <div className="text-lg font-medium">React Developer Certification</div>
-                  <div className="text-muted-foreground">Meta</div>
-                  <div className="text-sm text-muted-foreground mt-1">2021</div>
-                </div>
+
+            <div className="space-y-3">
+              <div className="text-lg font-medium">Wilfrid Laurier University</div>
+              <div className="text-muted-foreground leading-relaxed">
+                Honours Bachelor of Science in Computer Science — Specialization in Big Data
               </div>
+              <div className="text-sm text-muted-foreground">Graduated June 2025</div>
             </div>
-            */}
           </div>
-          {/*
-          <div>
-            <a
-              href="/Richard Liao PM Resume.pdf"
-              download
-              className="inline-flex items-center px-8 py-4 bg-black text-white text-sm font-medium hover:bg-gray-800 transition-colors duration-200"
-            >
-              <Download size={16} className="mr-2" />
-              Download Full Resume
-            </a>
-          </div>
-          */}
         </div>
       </div>
     </section>

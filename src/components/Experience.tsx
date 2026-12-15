@@ -4,26 +4,25 @@ import React from 'react';
 const Experience = () => {
   const experiences = [
     {
-      title: "Program Manager",
+      title: "Program Manager Intern",
       company: "Tesla",
-      location: "Palo Alto",
-      period: "September 2026 - Present ",
+      location: "Palo Alto, CA",
+      period: "September 2026 - Present",
       website: "https://www.tesla.com",
       description: "",
       responsibilities: [
-        "Working on the Robotaxi service and operations team"
+        "Developed a vehicle analytics dashboard POC using Python, SQL, and JavaScript and drove it to production in Stream, reaching 300+ daily unique users",
       ]
-
     },
     {
-      title: "Product Manager",
+      title: "Product Manager Intern",
       company: "Simplii Financial - CIBC",
       location: "Toronto, ON",
-      period: "January 2026 - August 2026 ",
+      period: "January 2026 - August 2026",
       website: "https://www.simplii.com",
       description: "",
       responsibilities: [
-        "Working on Simplii Financial's digital banking platform to improve the product and user experience"
+        "Drove product requirements and roadmapping with Engineering, UX, Business, and Legal for a $200M banking project",
       ]
     },
     {
@@ -95,7 +94,7 @@ const Experience = () => {
   ];
 
   return (
-    <section id="experience" className="py-32 section-padding bg-gray-50 dark:bg-[#141414] dark:text-white">
+    <section id="experience" className="py-32 section-padding section-surface dark:text-white section-divider">
       <div className="max-content-width">
         <div className="animate-fade-in">
           <h2 className="text-4xl md:text-6xl font-light tracking-tight mb-20 leading-tight">
@@ -137,12 +136,14 @@ const Experience = () => {
                         href={exp.website}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="underline hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                        className="underline hover:text-blue-600 dark:text-zinc-200 dark:hover:text-blue-300 transition-colors"
                       >
                         {exp.company}
                       </a>
                     </p>
-                    <p className="text-muted-foreground leading-relaxed mb-8">{exp.description}</p>
+                    {exp.description ? (
+                      <p className="text-muted-foreground leading-relaxed mb-8">{exp.description}</p>
+                    ) : null}
                     <ul className="space-y-3">
                       {exp.responsibilities.map((responsibility, respIndex) => (
                         <li key={respIndex} className="text-muted-foreground flex items-start dark:text-white">
